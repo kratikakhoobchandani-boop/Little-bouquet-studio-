@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+<defs><radialGradient id="petal" cx="35%" cy="28%" r="75%"><stop offset="0" stop-color="#fff0d8"/><stop offset=".28" stop-color="#f4eee6"/><stop offset="1" stop-color="#6d2338"/></radialGradient>
+<filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="2" seed="8"/><feColorMatrix values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 .12 0"/></filter></defs>
+<path d="M50 90 Q42 50 50 18 M50 54 L25 31 M50 45 L75 24" stroke="#75865d" stroke-width="2.5" fill="none"/><circle cx="25" cy="27" r="5" fill="#fff8ef" stroke="#cdbfb0"/><circle cx="32" cy="32" r="5" fill="#fff8ef" stroke="#cdbfb0"/><circle cx="39" cy="37" r="5" fill="#fff8ef" stroke="#cdbfb0"/><circle cx="25" cy="27" r="5" fill="#fff8ef" stroke="#cdbfb0"/><circle cx="32" cy="32" r="5" fill="#fff8ef" stroke="#cdbfb0"/><circle cx="39" cy="37" r="5" fill="#fff8ef" stroke="#cdbfb0"/><circle cx="25" cy="27" r="5" fill="#fff8ef" stroke="#cdbfb0"/>
+<path d="M50 61 Q47 78 51 100" stroke="#526d48" stroke-width="3" fill="none"/>
+<path d="M50 82 Q32 65 24 75 Q36 88 50 86 M51 90 Q66 70 78 77 Q67 92 51 94" fill="#70845a" stroke="#465d3e" stroke-width="1.3"/>
+<rect width="100" height="100" filter="url(#grain)" opacity=".16"/>
+</svg>
